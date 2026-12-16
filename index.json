@@ -1,0 +1,28 @@
+{
+ "plugins": {
+  "ai_jig": {
+   "api": 2,
+   "file": "ai-jig-1.6.0.zip",
+   "sha256": "879045b3232fb3a9a6cde045aafa239e09b5f95ad3da51eb06d8ff005b001a69",
+   "version": "1.6.0"
+  },
+  "gridfinity_jig": {
+   "api": 3,
+   "file": "gridfinity-jig-1.2.0.zip",
+   "sha256": "8a6d4e547ca0d3e472cba04939233a77a2eb0008f0fcbb7ca3de127f5b9dff92",
+   "version": "1.2.0"
+  },
+  "laser_jig": {
+   "api": 3,
+   "file": "laser-jig-1.3.0.zip",
+   "sha256": "4c449634ce8c9956f3b21db7a95908ffbd5d406d6b998cfadf37946044ac1626",
+   "version": "1.3.0"
+  },
+  "payment_jig": {
+   "api": 4,
+   "file": "payment-jig-1.2.0.zip",
+   "sha256": "5e9b002da46f20d1a736ebf76a80869aeec55ec1fc46dde54f55a5ee28da435c",
+   "version": "1.2.0"
+  }
+ }
+}
