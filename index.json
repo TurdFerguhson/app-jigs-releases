@@ -20,9 +20,9 @@
   },
   "maintenance_jig": {
    "api": 4,
-   "file": "maintenance-jig-1.4.0.zip",
-   "sha256": "eeb66e8db88ef9c9333f77bc416f5c13f6d259c25d064b8c84e31983caa721ef",
-   "version": "1.4.0"
+   "file": "maintenance-jig-1.4.1.zip",
+   "sha256": "ef6d0efc44f683a1dc03f26b3d693451d897d66724bf30ac0b7301d31474f590",
+   "version": "1.4.1"
   },
   "payment_jig": {
    "api": 5,
@@ -50,9 +50,9 @@
   },
   "rental_jig": {
    "api": 4,
-   "file": "rental-jig-1.1.0.zip",
-   "sha256": "3b851d072f154833e3e7976ee61b83574a1ebf77f572947800c63b3f936f3711",
-   "version": "1.1.0"
+   "file": "rental-jig-1.2.0.zip",
+   "sha256": "b48d47662bbdf2c740448181f4dc2ad33cde6a3ae1979d2e0fffbb525f9953b0",
+   "version": "1.2.0"
   },
   "scheduling_jig": {
    "api": 3,
