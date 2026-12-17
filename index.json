@@ -56,9 +56,9 @@
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.9.0.zip",
-   "sha256": "5e2dc28e95ccb86e07c77a62de76a8fb2220c0f9374e4712e7774e9dbbf5d80b",
-   "version": "1.9.0"
+   "file": "scheduling-jig-1.9.1.zip",
+   "sha256": "8d8ada382137b6f588ab35ca89e941c3502693b50c6f95e36d31bfd02962824d",
+   "version": "1.9.1"
   }
  }
 }
