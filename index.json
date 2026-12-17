@@ -6,12 +6,6 @@
    "sha256": "11030d23bd7f00c99aedb8bcdef627dcf2babce138a51b1aef8297dc013554a5",
    "version": "1.7.0"
   },
-  "gridfinity_jig": {
-   "api": 3,
-   "file": "gridfinity-jig-1.3.0.zip",
-   "sha256": "2eeec1a0ae4d6d55545defa7fd329ddd1fe76c0d8a08525e583b7f2369368b47",
-   "version": "1.3.0"
-  },
   "laser_jig": {
    "api": 3,
    "file": "laser-jig-1.4.0.zip",
