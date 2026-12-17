@@ -20,9 +20,15 @@
   },
   "payment_jig": {
    "api": 4,
-   "file": "payment-jig-1.2.2.zip",
-   "sha256": "b268af6bcd30b6f2b523857278cc0a9b6877821e1c380bac1111ac9bce9f667a",
-   "version": "1.2.2"
+   "file": "payment-jig-1.2.3.zip",
+   "sha256": "bb4ec5fd187a70759746dd0e21b7f952bc6c0f2e08dfb2b8613117d0fd47087a",
+   "version": "1.2.3"
+  },
+  "printing_jig": {
+   "api": 2,
+   "file": "3d-printing-jig-1.0.0.zip",
+   "sha256": "62f14c9614bc7e2655b5da32d1de6bc236ac68e9583d30af5d45088249abd9c0",
+   "version": "1.0.0"
   }
  }
 }
