@@ -32,9 +32,9 @@
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.7.3.zip",
-   "sha256": "0e6e0bb2d9ce3b8ede72fd2e79d1a5893b8db8dfa4da5ef2563c5cce323ee977",
-   "version": "1.7.3"
+   "file": "scheduling-jig-1.7.4.zip",
+   "sha256": "197074000ccdb7fb78972ef70766d1407df3fba5363acd0e0633266028c4abd7",
+   "version": "1.7.4"
   }
  }
 }
