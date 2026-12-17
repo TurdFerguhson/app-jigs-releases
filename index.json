@@ -19,10 +19,10 @@
    "version": "1.3.0"
   },
   "payment_jig": {
-   "api": 4,
-   "file": "payment-jig-1.2.3.zip",
-   "sha256": "bb4ec5fd187a70759746dd0e21b7f952bc6c0f2e08dfb2b8613117d0fd47087a",
-   "version": "1.2.3"
+   "api": 5,
+   "file": "payment-jig-1.2.4.zip",
+   "sha256": "54016c587f5ffe1131cef5f4893fa6ac6e1a06b4d16d7bef58db2a558b09f3c7",
+   "version": "1.2.4"
   },
   "printing_jig": {
    "api": 2,
