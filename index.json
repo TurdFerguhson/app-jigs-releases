@@ -26,9 +26,9 @@
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.4.0.zip",
-   "sha256": "b9f9ab294acb4f0485117eeec353e028543476d5267ebde57959ee45f430218c",
-   "version": "1.4.0"
+   "file": "3d-printing-jig-1.4.1.zip",
+   "sha256": "6867d0def348e67a719a64b76c471c4214116857fbf57c526760318b531b1b57",
+   "version": "1.4.1"
   },
   "scheduling_jig": {
    "api": 3,
