@@ -2,39 +2,39 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.6.0.zip",
-   "sha256": "879045b3232fb3a9a6cde045aafa239e09b5f95ad3da51eb06d8ff005b001a69",
-   "version": "1.6.0"
+   "file": "ai-jig-1.7.0.zip",
+   "sha256": "11030d23bd7f00c99aedb8bcdef627dcf2babce138a51b1aef8297dc013554a5",
+   "version": "1.7.0"
   },
   "gridfinity_jig": {
    "api": 3,
-   "file": "gridfinity-jig-1.2.0.zip",
-   "sha256": "8a6d4e547ca0d3e472cba04939233a77a2eb0008f0fcbb7ca3de127f5b9dff92",
-   "version": "1.2.0"
+   "file": "gridfinity-jig-1.3.0.zip",
+   "sha256": "2eeec1a0ae4d6d55545defa7fd329ddd1fe76c0d8a08525e583b7f2369368b47",
+   "version": "1.3.0"
   },
   "laser_jig": {
    "api": 3,
-   "file": "laser-jig-1.3.0.zip",
-   "sha256": "4c449634ce8c9956f3b21db7a95908ffbd5d406d6b998cfadf37946044ac1626",
-   "version": "1.3.0"
+   "file": "laser-jig-1.4.0.zip",
+   "sha256": "38132f9678c4b5f3e58197e6477e1891b5f13b38fefc77303515046f56d440f0",
+   "version": "1.4.0"
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.2.4.zip",
-   "sha256": "54016c587f5ffe1131cef5f4893fa6ac6e1a06b4d16d7bef58db2a558b09f3c7",
-   "version": "1.2.4"
+   "file": "payment-jig-1.3.0.zip",
+   "sha256": "70c9d8c168f37957358a949111a95ef0bb5ce3bf3f7bd5c5168165a38a43a26a",
+   "version": "1.3.0"
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.1.0.zip",
-   "sha256": "246d1eead054fd013f79946cd4bc104dd76dbdc3853d90d1ffbad44bc006e86c",
-   "version": "1.1.0"
+   "file": "3d-printing-jig-1.2.0.zip",
+   "sha256": "2e6fda9aa7cb492a3d9d4c61ae10b51dfca947a0a7482711f18a971a13455f24",
+   "version": "1.2.0"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.6.1.zip",
-   "sha256": "bfdd4191d18461ea5af22c8e6331002e764380cf73d4b0728fd3a4fa5bf5ce6f",
-   "version": "1.6.1"
+   "file": "scheduling-jig-1.7.0.zip",
+   "sha256": "8485f5e2a12bbdac6ccd46fe2cd9d98165a0963116ac417b766f14ad4b1f9fc8",
+   "version": "1.7.0"
   }
  }
 }
