@@ -32,9 +32,9 @@
   },
   "portal_jig": {
    "api": 3,
-   "file": "portal-jig-1.0.0.zip",
-   "sha256": "0893d45d4ce959f91cdb05fc6916902209804d4df6c6f5e08d5bfb58116e732c",
-   "version": "1.0.0"
+   "file": "portal-jig-1.1.0.zip",
+   "sha256": "b9730079cf644e7b40bb58e6163894358df043e02dba6ee5cea1f9c7d5b6edad",
+   "version": "1.1.0"
   },
   "printing_jig": {
    "api": 2,
@@ -44,9 +44,9 @@
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.1.0.zip",
-   "sha256": "313e0b8634557b9f6c637a2f9f9ce30201aac39ef53262c6408e5eee4e3e5e13",
-   "version": "1.1.0"
+   "file": "proof-jig-1.1.1.zip",
+   "sha256": "3fd2c190cc0ecb68b29fc0b3f9080b6f2eeeb22e9e2d04f0f85e940d7bc43810",
+   "version": "1.1.1"
   },
   "scheduling_jig": {
    "api": 3,
