@@ -44,9 +44,9 @@
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.0.0.zip",
-   "sha256": "b4ee139f2de717232a43d10e78833583c3ee257d5823c221164201f93898bba9",
-   "version": "1.0.0"
+   "file": "proof-jig-1.1.0.zip",
+   "sha256": "313e0b8634557b9f6c637a2f9f9ce30201aac39ef53262c6408e5eee4e3e5e13",
+   "version": "1.1.0"
   },
   "scheduling_jig": {
    "api": 3,
