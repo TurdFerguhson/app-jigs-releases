@@ -2,9 +2,9 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.0.zip",
-   "sha256": "11030d23bd7f00c99aedb8bcdef627dcf2babce138a51b1aef8297dc013554a5",
-   "version": "1.7.0"
+   "file": "ai-jig-1.7.1.zip",
+   "sha256": "912396043672faffbab32ec7474bfde0e104a2352c8afa83c76240990176571f",
+   "version": "1.7.1"
   },
   "laser_jig": {
    "api": 3,
@@ -14,9 +14,9 @@
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.3.0.zip",
-   "sha256": "70c9d8c168f37957358a949111a95ef0bb5ce3bf3f7bd5c5168165a38a43a26a",
-   "version": "1.3.0"
+   "file": "payment-jig-1.3.1.zip",
+   "sha256": "d022015ba466c85d18e27669eec1b98b5d9663ed5edb054732bdaa51e641d201",
+   "version": "1.3.1"
   },
   "printing_jig": {
    "api": 2,
