@@ -8,57 +8,57 @@
   },
   "label_jig": {
    "api": 3,
-   "file": "label-jig-1.1.0.zip",
-   "sha256": "d67f88c95fcc1d8341da6fe2c35d0a9df7a3bec613265b2431cb94e574557288",
-   "version": "1.1.0"
+   "file": "label-jig-1.1.1.zip",
+   "sha256": "7e72c9295f1fef370499424fa80c5b1a1854191816348a3391e5ded2fd51ecbb",
+   "version": "1.1.1"
   },
   "laser_jig": {
    "api": 3,
-   "file": "laser-jig-1.4.0.zip",
-   "sha256": "38132f9678c4b5f3e58197e6477e1891b5f13b38fefc77303515046f56d440f0",
-   "version": "1.4.0"
+   "file": "laser-jig-1.4.1.zip",
+   "sha256": "eb7b01b401e27d5dade9ce6cbdb451dd6f8dac165e2e496a71d8ee0e83e7e82a",
+   "version": "1.4.1"
   },
   "maintenance_jig": {
    "api": 4,
-   "file": "maintenance-jig-1.4.1.zip",
-   "sha256": "ef6d0efc44f683a1dc03f26b3d693451d897d66724bf30ac0b7301d31474f590",
-   "version": "1.4.1"
+   "file": "maintenance-jig-1.4.2.zip",
+   "sha256": "e09778a482726592d2874dca394f241744032f8ec8fdf7ebba73c3adbf59e404",
+   "version": "1.4.2"
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.3.1.zip",
-   "sha256": "d022015ba466c85d18e27669eec1b98b5d9663ed5edb054732bdaa51e641d201",
-   "version": "1.3.1"
+   "file": "payment-jig-1.3.2.zip",
+   "sha256": "32d6ad53e58da667cf5214ddb47aebd90499840ac217d9e3e6527c0da1c7ef5b",
+   "version": "1.3.2"
   },
   "portal_jig": {
    "api": 3,
-   "file": "portal-jig-1.3.0.zip",
-   "sha256": "a5e5952ce2bed954e05aca83bd6b11ea2c964060e818913c9083934ba3240fb3",
-   "version": "1.3.0"
+   "file": "portal-jig-1.3.1.zip",
+   "sha256": "867f622bfeed658a4247231d73364329f6f5f49f26baeb1b13cd3e6468e68b8e",
+   "version": "1.3.1"
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.6.1.zip",
-   "sha256": "8d2c680058888ab504766e6b8920853f29ab92b73968f93d5e94dc8f7b8ad0d1",
-   "version": "1.6.1"
+   "file": "3d-printing-jig-1.6.2.zip",
+   "sha256": "8586f19e0b1481f1b50b488ba05dceff09b0146ec6b1e20e32b3bf2b7cf3f57c",
+   "version": "1.6.2"
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.3.0.zip",
-   "sha256": "3b26ae4d513a60a52ffdde038d19816e93ad5aaa7d8eac7f4a36f2fe138481bf",
-   "version": "1.3.0"
+   "file": "proof-jig-1.3.1.zip",
+   "sha256": "dd6f28ce54e1b621046efcc4083821ab8dcc84f4fdf5501d0e3e96ce7434975c",
+   "version": "1.3.1"
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.14.4.zip",
-   "sha256": "6af0f6b9b30816f0c666b6f4c90d5ad060922c2a76f188309e55cc88d591c616",
-   "version": "1.14.4"
+   "file": "rental-jig-1.14.5.zip",
+   "sha256": "45159351cb73919c69fcd3cd55aee4fd1e0db1e6739f4f04ec5ec742d345c6bb",
+   "version": "1.14.5"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.9.1.zip",
-   "sha256": "8d8ada382137b6f588ab35ca89e941c3502693b50c6f95e36d31bfd02962824d",
-   "version": "1.9.1"
+   "file": "scheduling-jig-1.9.2.zip",
+   "sha256": "1b4b63e2dd55ba355a655b57ea2e6d8aedfa70045dbff5bb08cd09d08ff37b15",
+   "version": "1.9.2"
   }
  }
 }
