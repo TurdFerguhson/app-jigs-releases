@@ -50,9 +50,9 @@
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-4.1.0.zip",
-   "sha256": "fd263ad209cb887ab9fc33c6f68148b1a12e0f29e0daf58e8b4f606ea7f99544",
-   "version": "4.1.0"
+   "file": "rental-jig-4.2.0.zip",
+   "sha256": "be38aa934b0002144500d4761e3cee40963907994aaa5f13f58a0ee95e3d101a",
+   "version": "4.2.0"
   },
   "scheduling_jig": {
    "api": 3,
