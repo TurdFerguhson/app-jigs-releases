@@ -2,9 +2,9 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.1.zip",
-   "sha256": "912396043672faffbab32ec7474bfde0e104a2352c8afa83c76240990176571f",
-   "version": "1.7.1"
+   "file": "ai-jig-1.7.2.zip",
+   "sha256": "b44441470953e37eb7b97ca04b5cd61ce0028a7dd79626e92ff77f33918e6790",
+   "version": "1.7.2"
   },
   "label_jig": {
    "api": 3,
