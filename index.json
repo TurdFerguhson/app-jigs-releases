@@ -2,9 +2,9 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.2.zip",
-   "sha256": "b44441470953e37eb7b97ca04b5cd61ce0028a7dd79626e92ff77f33918e6790",
-   "version": "1.7.2"
+   "file": "ai-jig-1.7.3.zip",
+   "sha256": "04d69d9165fb381a74b1129575f99171b6b800d96cb8a36f0a344c60fdfd30b0",
+   "version": "1.7.3"
   },
   "label_jig": {
    "api": 3,
@@ -38,9 +38,9 @@
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.6.2.zip",
-   "sha256": "8586f19e0b1481f1b50b488ba05dceff09b0146ec6b1e20e32b3bf2b7cf3f57c",
-   "version": "1.6.2"
+   "file": "3d-printing-jig-1.6.3.zip",
+   "sha256": "f55e5bce5e68f6acd0c4dedb1af353aedd917b00086d787826f58d17baa44efb",
+   "version": "1.6.3"
   },
   "proof_jig": {
    "api": 3,
