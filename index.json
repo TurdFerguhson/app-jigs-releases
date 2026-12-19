@@ -8,9 +8,9 @@
   },
   "documentation_jig": {
    "api": 3,
-   "file": "documentation-jig-1.0.0.zip",
-   "sha256": "d61240fff89a0196890662b9288546dae576bcb4209abdf42db3fd6928a4eb0a",
-   "version": "1.0.0"
+   "file": "documentation-jig-1.1.0.zip",
+   "sha256": "8df15faefd24c4fa8501a2146d9abef4da7365d32653d94925c0f9268395a2c2",
+   "version": "1.1.0"
   },
   "label_jig": {
    "api": 3,
