@@ -60,11 +60,25 @@
    "sha256": "7c56ea676f3593a46d5e92ccc85e3568fb0b916813b954a3045eab07ad606afc",
    "version": "1.20.1"
   },
+  "request_jig": {
+   "api": 7,
+   "file": "request-jig-1.0.0.zip",
+   "min_host": 340,
+   "sha256": "eaaa474cd4f9030b7eec85d4ccc67e75c808ce6683620dc2b8758653b4a5085c",
+   "version": "1.0.0"
+  },
   "scheduling_jig": {
    "api": 3,
    "file": "scheduling-jig-1.10.0.zip",
    "sha256": "6639a06f5e282ee1ada23a4bde8460de00e262d6f8e89260806c7737003cbb4f",
    "version": "1.10.0"
+  },
+  "status_email_jig": {
+   "api": 7,
+   "file": "status-email-jig-1.0.0.zip",
+   "min_host": 340,
+   "sha256": "fb70b362a94bb1b3e8d58210debc5a2caedbfe483261817091665b60a3efc3f9",
+   "version": "1.0.0"
   }
  }
 }
