@@ -26,9 +26,9 @@
   },
   "maintenance_jig": {
    "api": 4,
-   "file": "maintenance-jig-1.4.2.zip",
-   "sha256": "e09778a482726592d2874dca394f241744032f8ec8fdf7ebba73c3adbf59e404",
-   "version": "1.4.2"
+   "file": "maintenance-jig-1.5.0.zip",
+   "sha256": "63218903ae11186cec8c84e2231fe023f97c0508e1d4ffabb3ec9f38f0f07abd",
+   "version": "1.5.0"
   },
   "payment_jig": {
    "api": 5,
