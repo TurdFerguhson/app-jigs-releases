@@ -6,6 +6,12 @@
    "sha256": "04d69d9165fb381a74b1129575f99171b6b800d96cb8a36f0a344c60fdfd30b0",
    "version": "1.7.3"
   },
+  "crm_jig": {
+   "api": 6,
+   "file": "crm-jig-1.0.0.zip",
+   "sha256": "927580f6526fdf0847a424a5264758f22e1ee0cdee127f84ad163ba86e1aeeac",
+   "version": "1.0.0"
+  },
   "documentation_jig": {
    "api": 3,
    "file": "documentation-jig-1.1.0.zip",
