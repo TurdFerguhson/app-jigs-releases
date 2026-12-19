@@ -8,9 +8,9 @@
   },
   "label_jig": {
    "api": 3,
-   "file": "label-jig-1.1.1.zip",
-   "sha256": "7e72c9295f1fef370499424fa80c5b1a1854191816348a3391e5ded2fd51ecbb",
-   "version": "1.1.1"
+   "file": "label-jig-1.1.2.zip",
+   "sha256": "00c3c8eeb78449ab8060a5d1e251a466517d3069d433d9392f73a782b9377b92",
+   "version": "1.1.2"
   },
   "laser_jig": {
    "api": 3,
