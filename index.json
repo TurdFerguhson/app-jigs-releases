@@ -8,9 +8,9 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.1.0.zip",
-   "sha256": "83f3d00b1fb181c3c0fba1af83deba6e50d7d2424360fe5ec16fa9bca879ee74",
-   "version": "1.1.0"
+   "file": "crm-jig-1.1.1.zip",
+   "sha256": "12acce750f4b3984629be79852e3505333eb236ec1624e03a31f33fb17dead06",
+   "version": "1.1.1"
   },
   "documentation_jig": {
    "api": 3,
@@ -56,9 +56,9 @@
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.20.0.zip",
-   "sha256": "7dca1d85ab1d1a7c1ef068b5eebfbd1279e9b0757fe48a1c863fa5f6edbbd039",
-   "version": "1.20.0"
+   "file": "rental-jig-1.20.1.zip",
+   "sha256": "7c56ea676f3593a46d5e92ccc85e3568fb0b916813b954a3045eab07ad606afc",
+   "version": "1.20.1"
   },
   "scheduling_jig": {
    "api": 3,
