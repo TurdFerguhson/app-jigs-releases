@@ -6,6 +6,12 @@
    "sha256": "04d69d9165fb381a74b1129575f99171b6b800d96cb8a36f0a344c60fdfd30b0",
    "version": "1.7.3"
   },
+  "docs_jig": {
+   "api": 3,
+   "file": "docs-jig-1.0.0.zip",
+   "sha256": "2b3e43223ddd193907b73a6d9b957a016063935eb8d3f150722c6804d6d066f2",
+   "version": "1.0.0"
+  },
   "label_jig": {
    "api": 3,
    "file": "label-jig-1.1.2.zip",
@@ -56,9 +62,9 @@
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.9.2.zip",
-   "sha256": "1b4b63e2dd55ba355a655b57ea2e6d8aedfa70045dbff5bb08cd09d08ff37b15",
-   "version": "1.9.2"
+   "file": "scheduling-jig-1.10.0.zip",
+   "sha256": "6639a06f5e282ee1ada23a4bde8460de00e262d6f8e89260806c7737003cbb4f",
+   "version": "1.10.0"
   }
  }
 }
