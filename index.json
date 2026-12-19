@@ -6,10 +6,10 @@
    "sha256": "04d69d9165fb381a74b1129575f99171b6b800d96cb8a36f0a344c60fdfd30b0",
    "version": "1.7.3"
   },
-  "docs_jig": {
+  "documentation_jig": {
    "api": 3,
-   "file": "docs-jig-1.0.0.zip",
-   "sha256": "2b3e43223ddd193907b73a6d9b957a016063935eb8d3f150722c6804d6d066f2",
+   "file": "documentation-jig-1.0.0.zip",
+   "sha256": "d61240fff89a0196890662b9288546dae576bcb4209abdf42db3fd6928a4eb0a",
    "version": "1.0.0"
   },
   "label_jig": {
