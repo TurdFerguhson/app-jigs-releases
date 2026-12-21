@@ -52,10 +52,10 @@
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.6.3.zip",
+   "file": "3d-printing-jig-1.7.0.zip",
    "name": "3D Printing",
-   "sha256": "f55e5bce5e68f6acd0c4dedb1af353aedd917b00086d787826f58d17baa44efb",
-   "version": "1.6.3"
+   "sha256": "c9884dedaf4be7c6aa5a6449a36994999169b3003725e56a994d82fbee7dac09",
+   "version": "1.7.0"
   },
   "proof_jig": {
    "api": 3,
@@ -95,6 +95,6 @@
    "version": "1.0.0"
   }
  },
- "signature": "mxkwb0XHdIzPerJoOuc/6sW2uSn97h2TF1NXUazYpyH9WLY8BfXz6rJJCAmfdew7RPOlg7LrO+pL84z4mwHzDA==",
- "signed_at": "2026-12-21T16:44:51Z"
+ "signature": "o6kW98hix+xX5MzBlq2d/YaQX6Y9tptbsg3HfibTUJaO7IP1fa9/BF23xYvPV+hK2jDIL+i0XPS9q3ersBj1CA==",
+ "signed_at": "2026-12-21T18:48:20Z"
 }
