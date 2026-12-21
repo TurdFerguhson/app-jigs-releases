@@ -3,10 +3,10 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.4.zip",
+   "file": "ai-jig-1.7.5.zip",
    "name": "AI Assistant",
-   "sha256": "2b8cd2e5966f2d699447562c9b1d76fc795373a39ab5eec3816734a9dcf3baec",
-   "version": "1.7.4"
+   "sha256": "3ac3f5f867eea502cd0788f56a84b815a7c665b2809eba21f402df81bf5e082d",
+   "version": "1.7.5"
   },
   "crm_jig": {
    "api": 6,
@@ -95,6 +95,6 @@
    "version": "1.0.0"
   }
  },
- "signature": "nlmC7Pi4pc4q7b3dRbx40rMVQTmwFYKPqd9+HeazUmLiKIoQQEZ390mcGszbeX96ChB72ojXB7o7ReTGvs2QBQ==",
- "signed_at": "2026-12-21T16:14:33Z"
+ "signature": "mxkwb0XHdIzPerJoOuc/6sW2uSn97h2TF1NXUazYpyH9WLY8BfXz6rJJCAmfdew7RPOlg7LrO+pL84z4mwHzDA==",
+ "signed_at": "2026-12-21T16:44:51Z"
 }
