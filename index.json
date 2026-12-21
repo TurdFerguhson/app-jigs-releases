@@ -66,10 +66,10 @@
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.22.0.zip",
+   "file": "rental-jig-1.22.1.zip",
    "name": "Rentals",
-   "sha256": "c421f5c6c43e4b0b144ddd20b034eb47ab89c8c88c7509bd56490b8142bfc623",
-   "version": "1.22.0"
+   "sha256": "8e3b666bb7f026a7862d90d94d86a35200b67961a9231809502d5eee370e1ce3",
+   "version": "1.22.1"
   },
   "request_jig": {
    "api": 7,
@@ -95,6 +95,6 @@
    "version": "1.0.0"
   }
  },
- "signature": "EST4npDLyoI+943xD7Y0kHOiWTrG0ZGUqwVug4K9YIjfJPShXUuDeJmgZC7NmAM2LiRI0xars0EI91AV7QMMCA==",
- "signed_at": "2026-12-21T21:48:43Z"
+ "signature": "BizEHXOoJORGBZVz6JzEqd0XFG8UILT09cy6uP4ueRRwcVXMxmzSi83jhmH4B+ACfnqSLTjvESviByPTmmVsAg==",
+ "signed_at": "2026-12-21T22:13:07Z"
 }
