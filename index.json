@@ -31,10 +31,10 @@
   },
   "laser_jig": {
    "api": 3,
-   "file": "laser-jig-1.6.0.zip",
+   "file": "laser-jig-1.6.1.zip",
    "name": "Laser",
-   "sha256": "93cdf1a77dd6b6bfd9eb1f19d0e7f62bfd02a6a2d617f7cde9ed68d8aa53e0ad",
-   "version": "1.6.0"
+   "sha256": "136481d998645017326ef7c828d2b34875bab3fee97fd231defd09ee763006f1",
+   "version": "1.6.1"
   },
   "maintenance_jig": {
    "api": 4,
@@ -95,6 +95,6 @@
    "version": "1.0.0"
   }
  },
- "signature": "mkfhfhd7HZVgu0jeuKcXyaG/4yc9Vz5oufU9SbLl/9O6kfM6m335p/wpmMml0h6xMVhQTw8abzjo3veL2oeEBg==",
- "signed_at": "2026-12-21T22:47:16Z"
+ "signature": "DZo4VBYIfb/9ETNjG6Qo4w7HfLseEsT3/VlnzGw6tmKsrAkRCQd9ZLrUCuElFlNhVVDye5pI+tIWeIe+H+tYBg==",
+ "signed_at": "2026-12-21T22:52:09Z"
 }
