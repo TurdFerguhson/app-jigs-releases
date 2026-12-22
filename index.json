@@ -1,4 +1,5 @@
 {
+ "channel": "dev",
  "key": "app-jigs-1",
  "plugins": {
   "ai_jig": {
@@ -95,6 +96,6 @@
    "version": "1.0.0"
   }
  },
- "signature": "3Cltnv3plkBiygYO471OVV3Yx9uKfrVXGWOCD3kTjgbX2d1DrNM+fZCXtiNo+zipTxghtFQHlT9L1SwtgpLzDw==",
- "signed_at": "2026-12-22T01:29:10Z"
+ "signature": "ASpooz8HCoCnQrN9c1gCBiVND4gwmvvf1LN8Sc0qm3YFzB/18ahLZ3iE/BQjJfv2haBae2iokFF/BB2SF8poCQ==",
+ "signed_at": "2026-12-22T02:01:54Z"
 }
