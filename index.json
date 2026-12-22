@@ -59,10 +59,10 @@
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.5.1.zip",
+   "file": "proof-jig-1.5.2.zip",
    "name": "Proofs",
-   "sha256": "0b347f0c16481379eac6a74722c4f80d20324a7240d5b65eb0b552a35c1a8566",
-   "version": "1.5.1"
+   "sha256": "d915b1243bd996234b1398e90ee3e557a81d07006252a7dbb5b48431424c853f",
+   "version": "1.5.2"
   },
   "rental_jig": {
    "api": 6,
@@ -95,6 +95,6 @@
    "version": "1.0.1"
   }
  },
- "signature": "C2AinbH2Iaa42Ino4ivjW4Rcue616WwM6R9DWu8ThC4mzw4EmVfoR/m6JusXSt1PJm2tiIe8sxIk63LK53ANDg==",
- "signed_at": "2026-12-22T16:52:10Z"
+ "signature": "zbv1PoQcqxqXhto3LTq1tRE41mm10dEKtHbtn+nP3kLg2wqAa+GyypX2kpViPEtib3hkXynEzG6tr+8+YVxoCw==",
+ "signed_at": "2026-12-22T21:18:18Z"
 }
