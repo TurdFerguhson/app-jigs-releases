@@ -3,17 +3,17 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.7.zip",
+   "file": "ai-jig-1.7.8.zip",
    "name": "AI Assistant",
-   "sha256": "37ba9aae2abdcdada82ae94468bc96b0af37811b6946cbe1ef0f3b4d80be3711",
-   "version": "1.7.7"
+   "sha256": "819bcea456f4c1d4348831023c56c38d88d0245b4d11b42a279b1e04faf8b53d",
+   "version": "1.7.8"
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.2.5.zip",
+   "file": "crm-jig-1.2.6.zip",
    "name": "CRM",
-   "sha256": "e9839676af322518d6072442f51504673c4883fb0bf7b0ce0a2e96bb940cb300",
-   "version": "1.2.5"
+   "sha256": "abf46c8324fa53fab93d1243efed23f6012ef2c72da01fd9dbbead87437d71cf",
+   "version": "1.2.6"
   },
   "documentation_jig": {
    "api": 3,
@@ -73,18 +73,18 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.0.2.zip",
+   "file": "request-jig-1.0.3.zip",
    "min_host": 340,
    "name": "Order Requests",
-   "sha256": "46fc08bc36f4b2a51ca47950c90e1baf7ab25cc1bb93f9280ce561c3d2c98ed8",
-   "version": "1.0.2"
+   "sha256": "201b5152ab7bc29e5becaf4c14cb098932ac0f71864b6a3a08f8bd7f704af5f4",
+   "version": "1.0.3"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.10.2.zip",
+   "file": "scheduling-jig-1.10.3.zip",
    "name": "Scheduling",
-   "sha256": "b71f21431e71df7132f6dfcc6284405a481d23f0e8d6db659620797d01929f07",
-   "version": "1.10.2"
+   "sha256": "d4d1ae527ac545be93fa15867c06247f8c570583072665bf64b995585b3180ee",
+   "version": "1.10.3"
   },
   "status_email_jig": {
    "api": 7,
@@ -95,6 +95,6 @@
    "version": "1.0.2"
   }
  },
- "signature": "JPwJoRic+DHk7CWAchhKLJ5j48byMlQM+nbLzHIeiSFKzlNTFrbi+moCiDlX1BnUo0NMkdCG54/PFp8fmjcQBg==",
- "signed_at": "2026-12-23T04:46:36Z"
+ "signature": "1ylIAguYTgRwZEXqtarsFFm99DKFlBDnMTdDP60U5TfBOZsQgvZ1gQp+j/saGezeriZLcxHzgjsGoczeyCRzCQ==",
+ "signed_at": "2026-12-23T19:07:06Z"
 }
