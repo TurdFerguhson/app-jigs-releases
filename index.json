@@ -10,10 +10,10 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.4.3.zip",
+   "file": "crm-jig-1.4.4.zip",
    "name": "CRM",
-   "sha256": "9516bb9fd380855dc5145ea73ad75e99717f2983ce6d823a897d780498e3145c",
-   "version": "1.4.3"
+   "sha256": "75a525730e95563054b7e90f5409a45b91214d19d23d13ffd6560883805964b4",
+   "version": "1.4.4"
   },
   "documentation_jig": {
    "api": 3,
@@ -66,10 +66,10 @@
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.22.3.zip",
+   "file": "rental-jig-1.22.4.zip",
    "name": "Rentals",
-   "sha256": "6c0ec7948b194f1f0ae969d80024afcdc750f1eec905cf572f6c15e0804bf953",
-   "version": "1.22.3"
+   "sha256": "0af0acefe0a6b4afad12585c0480f2121a4d46577ac3da121561c8298625d8de",
+   "version": "1.22.4"
   },
   "request_jig": {
    "api": 7,
@@ -95,6 +95,6 @@
    "version": "1.0.2"
   }
  },
- "signature": "7oavMK24g7Be8peVEVsa7HNpqi5R3uS8M/S301FzHM4Sv7Du0tVqrqmpoekOM6UHzh+QxZTk60r/h8J6YjeWDw==",
- "signed_at": "2026-12-24T03:36:02Z"
+ "signature": "jz9gPijr4cbhX6Fk2zL4+Pg9V06d9y9I/930rs8kmJsdK5bLXNrojOyShWGJZbPOLKM+bkUHzbKQmdgQ/MNNDA==",
+ "signed_at": "2026-12-24T03:39:45Z"
 }
