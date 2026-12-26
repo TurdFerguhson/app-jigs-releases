@@ -10,11 +10,11 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.8.1.zip",
+   "file": "crm-jig-1.8.2.zip",
    "min_host": 647,
    "name": "CRM",
-   "sha256": "a195d50f10a44cd7db0de47707ce42dc510a3b12c4be5fc1f8fe2ff6960d1455",
-   "version": "1.8.1"
+   "sha256": "589a4c579b4efe46d111c743cf5705ef66a8a61f1a6e507e70298320905b711f",
+   "version": "1.8.2"
   },
   "documentation_jig": {
    "api": 3,
@@ -25,17 +25,17 @@
   },
   "label_jig": {
    "api": 3,
-   "file": "label-jig-1.1.4.zip",
+   "file": "label-jig-1.2.0.zip",
    "name": "Label Maker",
-   "sha256": "31deaacf7505dc71b04e7d93e0dadb8e557824f56241e22b6e259795a9d315b1",
-   "version": "1.1.4"
+   "sha256": "9d464df7cbe859c906d1d1f84a815df7b8190b9ce5dfd0e4b14b20c095adcfec",
+   "version": "1.2.0"
   },
   "laser_jig": {
    "api": 3,
-   "file": "laser-jig-1.6.3.zip",
+   "file": "laser-jig-1.6.4.zip",
    "name": "Laser",
-   "sha256": "66734955c34510c72a244ee49bdd146dac244d63d70b88686bfb538bff00276a",
-   "version": "1.6.3"
+   "sha256": "093ad0b988d632a23372860cf6646ac272ca5737f38fa9ec9a3a806539a78941",
+   "version": "1.6.4"
   },
   "maintenance_jig": {
    "api": 4,
@@ -68,10 +68,10 @@
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.22.5.zip",
+   "file": "rental-jig-1.23.0.zip",
    "name": "Rentals",
-   "sha256": "4c9a0529390c56496592561e64cb90df88afa1375b65d1d9ceba1a223dafd899",
-   "version": "1.22.5"
+   "sha256": "24aeedf95905a978fcf10c8c0a35e6147739304ce18d3b80f3721c4fe2934290",
+   "version": "1.23.0"
   },
   "request_jig": {
    "api": 7,
@@ -83,10 +83,10 @@
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.10.3.zip",
+   "file": "scheduling-jig-1.11.1.zip",
    "name": "Scheduling",
-   "sha256": "d4d1ae527ac545be93fa15867c06247f8c570583072665bf64b995585b3180ee",
-   "version": "1.10.3"
+   "sha256": "87bcffb8defe7e0d34245b5fff09e0adc9cfad4cc40c27a71ead1e5d2605dc8a",
+   "version": "1.11.1"
   },
   "status_email_jig": {
    "api": 7,
@@ -97,6 +97,6 @@
    "version": "1.0.3"
   }
  },
- "signature": "2z7brG0YRtDG6ZmDzm5sy7rkRKXHtkRzXkx3MYQebypE5pcxG5YLKQY8pmixS4FbRvZCZQ3IOUlF0txmaIbKCQ==",
- "signed_at": "2026-12-26T13:40:10Z"
+ "signature": "gV7Zrngcf5CXtLSdeVDF5/elSAoQgrN4TGwSjIWfseQKprnwhPdtvr0c3lH0pMpQbzcLluYCu3v2pCObbIpWCg==",
+ "signed_at": "2026-12-26T14:19:50Z"
 }
