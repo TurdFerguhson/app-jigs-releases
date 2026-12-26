@@ -10,11 +10,11 @@
   },
   "crm_jig": {
    "api": 6,
-   "file": "crm-jig-1.8.5.zip",
+   "file": "crm-jig-1.9.0.zip",
    "min_host": 647,
    "name": "CRM",
-   "sha256": "6581653f30950db83369871d9eacbfedd0ac6bf19ea6fb8ec69896f6fd1866c3",
-   "version": "1.8.5"
+   "sha256": "3495e551d0a2957405425b5a3cfd1b86b03cc4b5d2375a4a0a7efc699795bff3",
+   "version": "1.9.0"
   },
   "documentation_jig": {
    "api": 3,
@@ -46,18 +46,18 @@
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.8.0.zip",
+   "file": "payment-jig-1.8.1.zip",
    "min_host": 638,
    "name": "Payments",
-   "sha256": "7daaabae23dca8e352f941ceae97edbf984bd4c28b17119db4ff05305b3c401f",
-   "version": "1.8.0"
+   "sha256": "9336761290578886a2887073beef21ce2e5c9bd330aa50ffb0800dec8fb0cf5b",
+   "version": "1.8.1"
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.8.5.zip",
+   "file": "3d-printing-jig-1.8.6.zip",
    "name": "3D Printing",
-   "sha256": "d0eb023ac68b6f4df6e21c4b18565323bc4af5fce5b9c239085879bf383bec7a",
-   "version": "1.8.5"
+   "sha256": "725a7bd8d9ad7b9cc7cf559805d7d28ef34250b54b1f2ba4f5412a7fc4008056",
+   "version": "1.8.6"
   },
   "proof_jig": {
    "api": 3,
@@ -75,11 +75,11 @@
   },
   "request_jig": {
    "api": 7,
-   "file": "request-jig-1.1.2.zip",
+   "file": "request-jig-1.1.3.zip",
    "min_host": 647,
    "name": "Order Requests",
-   "sha256": "2de67972be9f09f27d73d06695bb44bda774bda177a63622630e0034a46eb669",
-   "version": "1.1.2"
+   "sha256": "b7b9171a9adf4821f7d85e796655c05e9a905b033bf0e09232f9a03d4cd681a1",
+   "version": "1.1.3"
   },
   "scheduling_jig": {
    "api": 3,
@@ -90,13 +90,13 @@
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.0.4.zip",
+   "file": "status-email-jig-1.0.5.zip",
    "min_host": 340,
    "name": "Status Emails",
-   "sha256": "f759ac5ea2571514a2d441e111a478adc6897262817963082a64c4fef9e7998f",
-   "version": "1.0.4"
+   "sha256": "47e8a98c35657a23fec544babe59f1c98faade46503f23846baa3bee8fd3b91d",
+   "version": "1.0.5"
   }
  },
- "signature": "ZpxUfOs62qkRlUYb+rPx32pSvL4OwChhg4pRPbABkbCP4Dl5tSVWCVHwF+4F5x97su7aV9q34LkUPyHByQ4tAQ==",
- "signed_at": "2026-12-26T18:00:51Z"
+ "signature": "2RccRQzD9eveLF/ypaGS8+iFmZA5W5eD1nLwGfn0Zg8swFiYq8rWwk8bO3P3w6NM8kSL2GS8zr4/jeyuAdzcBg==",
+ "signed_at": "2026-12-26T22:48:36Z"
 }
