@@ -43,10 +43,10 @@
   },
   "maintenance_jig": {
    "api": 4,
-   "file": "maintenance-jig-1.6.1.zip",
+   "file": "maintenance-jig-1.7.0.zip",
    "name": "Maintenance",
-   "sha256": "8a908a94fc0822d12f86025f0ba9cb3dec3cbe818fc9cb3e0b399fb5d4e8b37a",
-   "version": "1.6.1"
+   "sha256": "c066d38a24fb86667d1cf1d83f72316245542a2bf8af097fa27618603e0687d7",
+   "version": "1.7.0"
   },
   "payment_jig": {
    "api": 5,
@@ -72,10 +72,10 @@
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.23.4.zip",
+   "file": "rental-jig-1.23.5.zip",
    "name": "Rentals",
-   "sha256": "5cfe4e1efb7e75695e578345139651731011f519d0b9fbe2c566d7a24562bda2",
-   "version": "1.23.4"
+   "sha256": "38557637a2275d0ba9ba9adaf02b98473063a02cb95d93869266f3c61b5d7c8c",
+   "version": "1.23.5"
   },
   "scheduling_jig": {
    "api": 3,
@@ -93,6 +93,6 @@
    "version": "1.1.3"
   }
  },
- "signature": "lMqaCcRKgUqxGU7rizsUJ1aShuLL5G80B9OJGRTN3GAwR1o0p4qRfJp7vEOSuega4M7c0ZGerDkAxfiyNd/kAQ==",
- "signed_at": "2026-12-28T03:46:47Z"
+ "signature": "hZBJf3Q8wihr8gS4vhzW34CgMI03ofHmbbKh+lt3gQdICw29+xGSV519Dbm7pd8mcsjEWTzgdkNWUiuhFWdBBQ==",
+ "signed_at": "2026-12-28T04:20:10Z"
 }
