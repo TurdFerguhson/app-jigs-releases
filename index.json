@@ -3,96 +3,96 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.9.zip",
+   "file": "ai-jig-1.7.10.zip",
    "min_host": 708,
    "name": "AI Assistant",
-   "sha256": "065e655001e92037b0e10b98d9d3c4c3d3ea682003ab2a6b48bee6cf7fd4a768",
-   "version": "1.7.9"
+   "sha256": "ee5643a5b0177b43ab6db056d0b9c9673b47d0a12fb846ba1bc471cdeda5b669",
+   "version": "1.7.10"
   },
   "crm_jig": {
    "api": 7,
-   "file": "crm-jig-1.15.0.zip",
+   "file": "crm-jig-1.15.1.zip",
    "min_host": 708,
    "name": "CRM",
    "replaces": [
     "request_jig"
    ],
-   "sha256": "e89880ff8751beafb5899617e4b2fa88cb7f380cdd0b7d5f788a204efcd145bc",
-   "version": "1.15.0"
+   "sha256": "95ec723ad5dc42209c92e1564570e2832220cc1a0b5f72a778b6a3ec6df7835b",
+   "version": "1.15.1"
   },
   "documentation_jig": {
    "api": 3,
-   "file": "documentation-jig-1.1.4.zip",
+   "file": "documentation-jig-1.1.5.zip",
    "name": "Documentation",
-   "sha256": "e792982f53545f1343e1059ebcf816eedbc32a6a16dfcf6e9c0c7423e5a424b4",
-   "version": "1.1.4"
+   "sha256": "6d2bc88eb401a3ad36202e56914701f5717cf108718063ff3131f90c0db59b98",
+   "version": "1.1.5"
   },
   "label_jig": {
    "api": 3,
-   "file": "label-jig-1.2.0.zip",
+   "file": "label-jig-1.2.1.zip",
    "name": "Label Maker",
-   "sha256": "9d464df7cbe859c906d1d1f84a815df7b8190b9ce5dfd0e4b14b20c095adcfec",
-   "version": "1.2.0"
+   "sha256": "83fd270abc182f7d043374973e1a62f2cbfac421095a65e3446837db106354cb",
+   "version": "1.2.1"
   },
   "laser_jig": {
    "api": 3,
-   "file": "laser-jig-1.6.5.zip",
+   "file": "laser-jig-1.6.6.zip",
    "name": "Laser",
-   "sha256": "30f5feb7bd951f908c9cc6944166fb97b3330ab063793873292b9f8532dd942b",
-   "version": "1.6.5"
+   "sha256": "977bef652a0cf8ba61e84d9765fbec574d6cc1b5bf1cdf919344b6d3c00ce23d",
+   "version": "1.6.6"
   },
   "maintenance_jig": {
    "api": 4,
-   "file": "maintenance-jig-1.6.0.zip",
+   "file": "maintenance-jig-1.6.1.zip",
    "name": "Maintenance",
-   "sha256": "a3a212bd87f006d2ef3958c5516a584f1aad3a7821bc12246f3384dedcdcfcf0",
-   "version": "1.6.0"
+   "sha256": "8a908a94fc0822d12f86025f0ba9cb3dec3cbe818fc9cb3e0b399fb5d4e8b37a",
+   "version": "1.6.1"
   },
   "payment_jig": {
    "api": 5,
-   "file": "payment-jig-1.8.2.zip",
+   "file": "payment-jig-1.8.3.zip",
    "min_host": 638,
    "name": "Payments",
-   "sha256": "111bd00dff58ba22b5f220936b081ccbeef5949a7099109bcf9809bb261cfd0d",
-   "version": "1.8.2"
+   "sha256": "149c6fe4221430cebe99d66df74607ae6040487639c38dd31f534e39ccc19a12",
+   "version": "1.8.3"
   },
   "printing_jig": {
    "api": 2,
-   "file": "3d-printing-jig-1.8.8.zip",
+   "file": "3d-printing-jig-1.8.9.zip",
    "name": "3D Printing",
-   "sha256": "834c9fed8ff7e2a620a9dba7278f6e100acd343595b795def5535b7e9b51eaa6",
-   "version": "1.8.8"
+   "sha256": "ab5df470f3745878803649b94255a2c432923fb784c9f2f2ca3b4b70b8228dbe",
+   "version": "1.8.9"
   },
   "proof_jig": {
    "api": 3,
-   "file": "proof-jig-1.6.3.zip",
+   "file": "proof-jig-1.6.4.zip",
    "name": "Proofs",
-   "sha256": "43d2ce70cd1f20eef674283a8e9c7a90e3bb0327655eeedd666d866bf15024ad",
-   "version": "1.6.3"
+   "sha256": "f863184293c2f45001e47bddb8776dc1c24e2f2722cd8b65adcb22b568e3282a",
+   "version": "1.6.4"
   },
   "rental_jig": {
    "api": 6,
-   "file": "rental-jig-1.23.3.zip",
+   "file": "rental-jig-1.23.4.zip",
    "name": "Rentals",
-   "sha256": "e879fb857000d0b3c9b0188fc94d611e91dd416f1d6333c468f90f6ee7343872",
-   "version": "1.23.3"
+   "sha256": "5cfe4e1efb7e75695e578345139651731011f519d0b9fbe2c566d7a24562bda2",
+   "version": "1.23.4"
   },
   "scheduling_jig": {
    "api": 3,
-   "file": "scheduling-jig-1.13.1.zip",
+   "file": "scheduling-jig-1.13.2.zip",
    "name": "Scheduling",
-   "sha256": "3f19a1f9d24df93b9efa374d599bc406d13ed37e0ef4f9b6916162ecbff1abea",
-   "version": "1.13.1"
+   "sha256": "e785ebfc853079785cd58f208b0c0d8813fcc22717d63d211c8ab69e092f5f4a",
+   "version": "1.13.2"
   },
   "status_email_jig": {
    "api": 7,
-   "file": "status-email-jig-1.1.2.zip",
+   "file": "status-email-jig-1.1.3.zip",
    "min_host": 686,
    "name": "Status Emails",
-   "sha256": "6a1fd934c3757c0b1a84678290734d482b619bf6dbee468951c52a64aece80ca",
-   "version": "1.1.2"
+   "sha256": "15fb0ff6e7a51d103e4634734501e9aa9fcec1288fd9ff99929554b781196a8d",
+   "version": "1.1.3"
   }
  },
- "signature": "C5G03LIqPkRxeTjt6GKvxh9oYz9cF9JEY7PoIwxQ9XHdq5tXzFK+ca1zC2iI9UAYk8qW4rD5SMSCgzdlN9Q4Bg==",
- "signed_at": "2026-12-28T02:51:58Z"
+ "signature": "lMqaCcRKgUqxGU7rizsUJ1aShuLL5G80B9OJGRTN3GAwR1o0p4qRfJp7vEOSuega4M7c0ZGerDkAxfiyNd/kAQ==",
+ "signed_at": "2026-12-28T03:46:47Z"
 }
