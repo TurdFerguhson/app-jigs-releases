@@ -3,21 +3,22 @@
  "plugins": {
   "ai_jig": {
    "api": 2,
-   "file": "ai-jig-1.7.8.zip",
+   "file": "ai-jig-1.7.9.zip",
+   "min_host": 708,
    "name": "AI Assistant",
-   "sha256": "819bcea456f4c1d4348831023c56c38d88d0245b4d11b42a279b1e04faf8b53d",
-   "version": "1.7.8"
+   "sha256": "065e655001e92037b0e10b98d9d3c4c3d3ea682003ab2a6b48bee6cf7fd4a768",
+   "version": "1.7.9"
   },
   "crm_jig": {
    "api": 7,
-   "file": "crm-jig-1.14.2.zip",
-   "min_host": 687,
+   "file": "crm-jig-1.15.0.zip",
+   "min_host": 708,
    "name": "CRM",
    "replaces": [
     "request_jig"
    ],
-   "sha256": "725a8c548772ad0384342f9464ac049ce1b9212928d31d63fae2124d8040022d",
-   "version": "1.14.2"
+   "sha256": "e89880ff8751beafb5899617e4b2fa88cb7f380cdd0b7d5f788a204efcd145bc",
+   "version": "1.15.0"
   },
   "documentation_jig": {
    "api": 3,
@@ -92,6 +93,6 @@
    "version": "1.1.2"
   }
  },
- "signature": "x/i/FulYx8qIIvVMSZjEVHE+k0Z+k2gbUzX4mat1QahpQKiiRUmdseqd+C7Lxu8baEIv7tnsNztmapAUG7qNBg==",
- "signed_at": "2026-12-28T00:33:26Z"
+ "signature": "47Npft6bAsacPOXSHcPELJldLfOzIM3tCro4UEqR8rJ2rEWUk2EwnRDCzJqq3MD0FoepwFXyHVPpkGzeILC8Bg==",
+ "signed_at": "2026-12-28T01:01:24Z"
 }
